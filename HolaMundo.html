@@ -3,87 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hola Mundo - Rodrigo 🚀</title>
+  <title>Consorcio Bon Gourmet</title>
   
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400&display=swap" rel="stylesheet">
+
   <style>
     body {
       margin: 0;
       height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      font-family: 'Segoe UI', system-ui, sans-serif;
-      color: white;
+      background: linear-gradient(135deg, #d4af37, #b8860b, #ffd700); /* gradiente dorado elegante */
+      font-family: 'Roboto', sans-serif;
+      color: #1a1a1a;
+      overflow: hidden;
+    }
+
+    .header {
+      position: absolute;
+      top: 40px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      z-index: 10;
+    }
+
+    .header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4.5rem;
+      margin: 0;
+      color: #2c1800; /* marrón oscuro para contraste premium */
+      text-shadow: 
+        0 2px 4px rgba(0,0,0,0.3),
+        0 0 20px rgba(212,175,55,0.6); /* glow dorado sutil */
+      letter-spacing: 4px;
+    }
+
+    .header h1 span {
+      color: #b8860b;
+      font-weight: bold;
     }
 
     .container {
-      text-align: center;
-      padding: 40px;
-      background: rgba(0, 0, 0, 0.2);
-      border-radius: 20px;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-      transition: transform 0.3s;
+      height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      padding-top: 120px; /* espacio para el título arriba */
+      box-sizing: border-box;
     }
 
-    .container:hover {
-      transform: scale(1.05);
+    .quadrant {
+      display: flex;
+      justify-content: center;
+      align-items: center;
     }
 
-    h1 {
-      font-size: 4.5rem;
-      margin: 0;
-      text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    .logo {
+      width: 220px;
+      height: 220px;
+      object-fit: contain;
+      transition: transform 0.4s ease, filter 0.3s;
+      filter: drop-shadow(0 8px 16px rgba(0,0,0,0.5));
     }
 
-    p {
-      font-size: 1.4rem;
-      margin: 20px 0;
-      opacity: 0.9;
+    .logo:hover {
+      transform: scale(1.18) rotate(10deg);
+      filter: drop-shadow(0 12px 24px rgba(0,0,0,0.6));
     }
 
-    button {
-      padding: 14px 32px;
-      font-size: 1.2rem;
-      background: #ff6b6b;
-      color: white;
-      border: none;
-      border-radius: 50px;
-      cursor: pointer;
-      transition: all 0.3s;
-      box-shadow: 0 5px 15px rgba(255,107,107,0.4);
-    }
-
-    button:hover {
-      background: #ff4757;
-      transform: translateY(-3px);
-      box-shadow: 0 8px 25px rgba(255,107,107,0.5);
-    }
+    /* Sutiles fondos por cuadrante (muy transparentes) */
+    .q1 { background: rgba(255,215,0,0.06); }
+    .q2 { background: rgba(218,165,32,0.06); }
+    .q3 { background: rgba(184,134,11,0.06); }
+    .q4 { background: rgba(255,223,0,0.06); }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <h1 id="saludo">¡Hola Mundo!</h1>
-    <p>Estoy listo para aprender y crear cosas geniales ✨</p>
-    <button onclick="cambiarSaludo()">Cambiar saludo</button>
+  <div class="header">
+    <h1>Consorcio <span>Bon Gourmet</span></h1>
   </div>
 
-  <script>
-    function cambiarSaludo() {
-      const saludos = [
-        "¡Hola Rodrigo! 🌟",
-        "¡Qué tal, crack! 💪",
-        "¡Vamos con todo! 🔥",
-        "¡Hoy la rompemos! 🚀",
-        "¡Hola desde Lima! 🇵🇪"
-      ];
-      
-      const random = Math.floor(Math.random() * saludos.length);
-      document.getElementById("saludo").textContent = saludos[random];
-    }
-  </script>
+  <div class="container">
+    <div class="quadrant q1">
+      <img src="https://thumbs.dreamstime.com/b/vector-golden-logo-abstract-image-tree-minimalist-style-design-378798311.jpg" 
+           alt="Logo genérico gourmet 1" class="logo">
+    </div>
+    
+    <div class="quadrant q2">
+      <img src="https://thumbs.dreamstime.com/b/golden-elegant-letter-p-floral-logo-vintage-drawn-emblem-book-design-weeding-card-brand-name-business-restaurant-boutique-185141184.jpg" 
+           alt="Logo genérico gourmet 2" class="logo">
+    </div>
+    
+    <div class="quadrant q3">
+      <img src="https://thumbs.dreamstime.com/b/golden-elegant-letter-e-floral-logo-vintage-drawn-emblem-book-design-weeding-card-brand-name-business-restaurant-boutique-185141154.jpg" 
+           alt="Logo genérico gourmet 3" class="logo">
+    </div>
+    
+    <div class="quadrant q4">
+      <img src="https://thumbs.dreamstime.com/b/golden-elegant-letter-r-floral-logo-vintage-drawn-emblem-book-design-weeding-card-brand-name-business-restaurant-boutique-185141113.jpg" 
+           alt="Logo genérico gourmet 4" class="logo">
+    </div>
+  </div>
 
 </body>
 </html>
