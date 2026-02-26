@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hola Mundo - Rodrigo 🚀</title>
+  
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      color: white;
+    }
+
+    .container {
+      text-align: center;
+      padding: 40px;
+      background: rgba(0, 0, 0, 0.2);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .container:hover {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 4.5rem;
+      margin: 0;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    p {
+      font-size: 1.4rem;
+      margin: 20px 0;
+      opacity: 0.9;
+    }
+
+    button {
+      padding: 14px 32px;
+      font-size: 1.2rem;
+      background: #ff6b6b;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s;
+      box-shadow: 0 5px 15px rgba(255,107,107,0.4);
+    }
+
+    button:hover {
+      background: #ff4757;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(255,107,107,0.5);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1 id="saludo">¡Hola Mundo!</h1>
+    <p>Estoy listo para aprender y crear cosas geniales ✨</p>
+    <button onclick="cambiarSaludo()">Cambiar saludo</button>
+  </div>
+
+  <script>
+    function cambiarSaludo() {
+      const saludos = [
+        "¡Hola Rodrigo! 🌟",
+        "¡Qué tal, crack! 💪",
+        "¡Vamos con todo! 🔥",
+        "¡Hoy la rompemos! 🚀",
+        "¡Hola desde Lima! 🇵🇪"
+      ];
+      
+      const random = Math.floor(Math.random() * saludos.length);
+      document.getElementById("saludo").textContent = saludos[random];
+    }
+  </script>
+
+</body>
+</html>
